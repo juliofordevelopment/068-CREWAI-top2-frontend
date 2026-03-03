@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///[project]/styles/layout.module.css"],"sourcesContent":[".layout {\n  max-width: 800px;\n  margin: 40px auto;\n  padding: 0 20px;\n}\n\n.title {\n  text-align: center;\n  font-size: 28px;\n  margin-bottom: 5px;\n}\n\n.subtitle {\n  text-align: center;\n  color: #666;\n  margin-bottom: 30px;\n}\n"],"names":[],"mappings":"AAAA;;;;;;AAMA;;;;;;AAMA"}}]
+}
